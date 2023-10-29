@@ -78,7 +78,7 @@ See [this](https://github.com/dvassallo/s3-benchmark/blob/master/main.go#L123-L1
 
 ## S3 to EC2 Bandwidth
 
-I ran this benchmark on all current generation EC2 instance types as of 2019-04-02. I put the data in an interactive spreadsheet that you can [download here](/Analysis%20of%20S3%20Performance%20from%20EC2.xlsx?raw=true). Feel free to share it with your friends and colleagues.
+I ran this benchmark on all current generation EC2 instance types as of 2019-04-02. I put the data in an interactive spreadsheet that you can [download here](https://github.com/NiklasRosenstein/s3-benchmark/files/13198554/Analysis.of.S3.Performance.from.EC2.zip). Feel free to share it with your friends and colleagues.
 
 ### Analysis
 
@@ -272,7 +272,7 @@ Unlike the first byte latency, the time to last byte obviously follows the objec
 <img width="1560" alt="ec2_s3_perf_ttlb" src="https://github.com/NiklasRosenstein/s3-benchmark/assets/1318438/fbb85e28-896a-4908-adac-f10391d927ef">
 
 
-If you want to analyze the data further, you can [download the spreadsheet](/Analysis%20of%20S3%20Performance%20from%20EC2.xlsx?raw=true) with all the raw data and the interactive features shown in the screenshots. Here's a [45 second demo](https://www.youtube.com/watch?v=f5CacEcWC9s) of what you can do with it.
+If you want to analyze the data further, you can [download the spreadsheet](https://github.com/NiklasRosenstein/s3-benchmark/files/13198554/Analysis.of.S3.Performance.from.EC2.zip) with all the raw data and the interactive features shown in the screenshots. Here's a [45 second demo](https://www.youtube.com/watch?v=f5CacEcWC9s) of what you can do with it.
 
 ## License
 
